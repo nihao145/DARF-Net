@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.bak
+.venv/
+venv/
+.idea/
+.vscode/
+data/
+checkpoints/
+outputs/
+*.pth
+*.pt
+*.ckpt
+*.log
